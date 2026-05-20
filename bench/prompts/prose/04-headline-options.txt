@@ -1,0 +1,1 @@
+Give five headline options for a blog post titled "Why our team switched from microservices back to a monolith." Each headline under 70 characters.

@@ -1,0 +1,1 @@
+A train leaves station A at 9:00 going 60 km/h. Another leaves station B at 9:30 going 80 km/h toward A. Stations are 280 km apart. At what time do they meet? Show your reasoning.

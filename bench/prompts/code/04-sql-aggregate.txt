@@ -1,0 +1,1 @@
+Write a single PostgreSQL query that returns the top 5 customers by total order value in 2024, with their name, total, and order count.

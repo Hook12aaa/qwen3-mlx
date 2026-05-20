@@ -1,0 +1,9 @@
+build/
+build-prof/
+runs/
+*.gguf
+.DS_Store
+.cache/
+compile_commands.json
+docs/plans/
+docs/specs/

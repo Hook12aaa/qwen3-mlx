@@ -1,0 +1,1 @@
+Write an iterative Python function `fib(n)` that returns the n-th Fibonacci number (n >= 0). Include input validation. No memoization.

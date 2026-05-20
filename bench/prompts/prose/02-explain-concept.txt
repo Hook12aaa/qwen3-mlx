@@ -1,0 +1,1 @@
+Explain what a hash map is to a curious 14-year-old who knows arrays but nothing about hashing. Two short paragraphs.

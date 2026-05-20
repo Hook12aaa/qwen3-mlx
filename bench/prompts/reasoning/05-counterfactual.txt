@@ -1,0 +1,1 @@
+If TCP had been designed with built-in encryption from day one, how would the modern web look different today? Give two concrete consequences with reasoning.

@@ -1,0 +1,1 @@
+Define a Rust trait `Serializer` with one method `serialize(&self) -> String`, then implement it for `i32` and `String`.

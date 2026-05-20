@@ -1,0 +1,1 @@
+In Rust, write a function that parses a JSON string containing a list of `{name: string, age: u32}` objects and returns a `Vec<Person>`. Use serde.

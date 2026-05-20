@@ -1,0 +1,1 @@
+Discuss the trade-off between SQL transaction isolation level READ COMMITTED and SERIALIZABLE for a high-concurrency e-commerce checkout. When would you pick each?

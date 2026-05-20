@@ -1,0 +1,152 @@
+[
+  {
+    "bucket": "code",
+    "eagle_draft_n": 5,
+    "eagle_enabled": false,
+    "name": "01-fibonacci",
+    "tok_per_s": 126.83273974807857,
+    "tokens": 197,
+    "ttft_ms": 469.246042,
+    "wall_s": 2.046740583
+  },
+  {
+    "bucket": "code",
+    "eagle_draft_n": 5,
+    "eagle_enabled": false,
+    "name": "02-binary-search",
+    "tok_per_s": 125.44505231011952,
+    "tokens": 197,
+    "ttft_ms": 39.817917,
+    "wall_s": 1.634610334
+  },
+  {
+    "bucket": "code",
+    "eagle_draft_n": 5,
+    "eagle_enabled": false,
+    "name": "03-json-parse",
+    "tok_per_s": 126.49150281471265,
+    "tokens": 197,
+    "ttft_ms": 37.930416,
+    "wall_s": 1.619419125
+  },
+  {
+    "bucket": "code",
+    "eagle_draft_n": 5,
+    "eagle_enabled": false,
+    "name": "04-sql-aggregate",
+    "tok_per_s": 126.21884338417486,
+    "tokens": 197,
+    "ttft_ms": 38.671041,
+    "wall_s": 1.623531042
+  },
+  {
+    "bucket": "code",
+    "eagle_draft_n": 5,
+    "eagle_enabled": false,
+    "name": "05-rust-trait",
+    "tok_per_s": 126.29355845729292,
+    "tokens": 197,
+    "ttft_ms": 38.169208,
+    "wall_s": 1.622022292
+  },
+  {
+    "bucket": "prose",
+    "eagle_draft_n": 5,
+    "eagle_enabled": false,
+    "name": "01-summary",
+    "tok_per_s": 122.3602979473255,
+    "tokens": 73,
+    "ttft_ms": 52.552459,
+    "wall_s": 0.674026625
+  },
+  {
+    "bucket": "prose",
+    "eagle_draft_n": 5,
+    "eagle_enabled": false,
+    "name": "02-explain-concept",
+    "tok_per_s": 125.27760318856718,
+    "tokens": 180,
+    "ttft_ms": 38.516375,
+    "wall_s": 1.499520542
+  },
+  {
+    "bucket": "prose",
+    "eagle_draft_n": 5,
+    "eagle_enabled": false,
+    "name": "03-rewrite-tone",
+    "tok_per_s": 119.98052706447301,
+    "tokens": 47,
+    "ttft_ms": 38.366708,
+    "wall_s": 0.455382292
+  },
+  {
+    "bucket": "prose",
+    "eagle_draft_n": 5,
+    "eagle_enabled": false,
+    "name": "04-headline-options",
+    "tok_per_s": 124.17594627329609,
+    "tokens": 79,
+    "ttft_ms": 38.178,
+    "wall_s": 0.698752375
+  },
+  {
+    "bucket": "prose",
+    "eagle_draft_n": 5,
+    "eagle_enabled": false,
+    "name": "05-product-bullets",
+    "tok_per_s": 123.52817042769914,
+    "tokens": 96,
+    "ttft_ms": 39.449375,
+    "wall_s": 0.841151375
+  },
+  {
+    "bucket": "reasoning",
+    "eagle_draft_n": 5,
+    "eagle_enabled": false,
+    "name": "01-math-word",
+    "tok_per_s": 126.62548542077688,
+    "tokens": 197,
+    "ttft_ms": 53.211916,
+    "wall_s": 1.632939042
+  },
+  {
+    "bucket": "reasoning",
+    "eagle_draft_n": 5,
+    "eagle_enabled": false,
+    "name": "02-logic-puzzle",
+    "tok_per_s": 128.53434297059735,
+    "tokens": 197,
+    "ttft_ms": 37.65925,
+    "wall_s": 1.59387375
+  },
+  {
+    "bucket": "reasoning",
+    "eagle_draft_n": 5,
+    "eagle_enabled": false,
+    "name": "03-causal-chain",
+    "tok_per_s": 128.3652624712088,
+    "tokens": 197,
+    "ttft_ms": 37.53475,
+    "wall_s": 1.595800292
+  },
+  {
+    "bucket": "reasoning",
+    "eagle_draft_n": 5,
+    "eagle_enabled": false,
+    "name": "04-trade-off",
+    "tok_per_s": 127.6617814143408,
+    "tokens": 197,
+    "ttft_ms": 37.592167,
+    "wall_s": 1.604459458
+  },
+  {
+    "bucket": "reasoning",
+    "eagle_draft_n": 5,
+    "eagle_enabled": false,
+    "name": "05-counterfactual",
+    "tok_per_s": 128.73514631674985,
+    "tokens": 197,
+    "ttft_ms": 37.854583,
+    "wall_s": 1.591642667
+  }
+]

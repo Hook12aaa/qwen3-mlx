@@ -1,0 +1,1 @@
+Implement a binary search in TypeScript: `function bsearch<T>(arr: T[], target: T, cmp: (a:T,b:T)=>number): number`. Return the index or -1.
